@@ -34,16 +34,16 @@
 </nav>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">Last updated: 6 December 2026</p>
+  <p class="muted">Last updated: 24 December 2026</p>
 
   <p>This Privacy Policy explains how the mobile and Android TV game <strong>Mr. Jellyto</strong> (Android package <code>com.jellyto.doncode</code>), published by <strong>DoN-Code</strong> (George Lucian) ("we", "us", "our"), collects, uses, stores, and protects information when you play the game or visit our legal and support pages.</p>
 
   <div class="callout">
-    <strong>The short version:</strong> Mr. Jellyto has <strong>zero ads</strong>, never sells your data, and never tracks you across apps or websites. Offline play keeps your progress on your device. If you choose to sign in (when online accounts are enabled in a build), we only store the minimum account and game-progress data needed to save and restore your profile.
+    <strong>The short version:</strong> Mr. Jellyto has <strong>zero ads</strong>, never sells your data, and never tracks you across apps or websites. Offline play keeps your progress on your device. If you choose to sign in (when online accounts are enabled in a build), we only store the minimum account and game-progress data needed to save and restore your profile. The game also sends anonymous totals (such as how often a level is lost) to our own server; you can turn that off in Settings.
   </div>
 
   <h2>1. Information Stored on Your Device (Offline Play)</h2>
-  <p>When you play Mr. Jellyto locally without an online account, your game progress (levels completed, stars, coins, unlocked cosmetics, Patisserie upgrades, Recipe Album progress, daily reward status, and audio/tutorial preferences) is saved locally on your device. We do not receive this local save file. Uninstalling the game or clearing app storage removes local data. Depending on your Android device settings, Android Auto Backup may include app data in your personal Google account backup, which is controlled by you and Google.</p>
+  <p>When you play Mr. Jellyto locally without an online account, your game progress (levels completed, stars, coins, unlocked cosmetics, Patisserie upgrades, Recipe Album progress, daily reward status, and audio/tutorial preferences) is saved locally on your device. We do not receive this local save file. Without an account, the game only sends the anonymous game statistics described in section 5 and, when you buy something, the purchase check described in section 4. Uninstalling the game or clearing app storage removes local data. Depending on your Android device settings, Android Auto Backup may include app data in your personal Google account backup, which is controlled by you and Google.</p>
 
   <h2>2. Optional Accounts &amp; Cloud Save (When Enabled)</h2>
   <p>Builds that include optional sign-in let you continue as a Guest or link a Google or Facebook account (including QR/device-code sign-in on Android TV). When you sign in:</p>
@@ -51,6 +51,7 @@
     <li><strong>Authentication identifiers:</strong> Firebase Authentication creates a unique account ID (UID) and records which sign-in provider(s) you linked (anonymous guest, Google, or Facebook).</li>
     <li><strong>Profile preferences:</strong> Your chosen in-game avatar (preset icon 0–7) and chosen in-game display name (a preset name, or your Google first name only if you explicitly tap to use it).</li>
     <li><strong>Synced game progress:</strong> Server-backed profile, run settlements, and reward progress so you can restore your game across reinstalls or devices.</li>
+    <li><strong>Rival recordings (shared with other players):</strong> When you finish a 1v1 duel while signed in, a short recording of that run (distance, coins, limbs and trap timing over time) is stored with your trophy count, rating and avatar colour. Other players race it as a rival and see a preset display name; they never see your account ID or your Google name. When someone races your run, we store who won so we can tell you next time you play. Recordings are deleted after 14 days (at most 20 are kept per player), and all of them are deleted with your account.</li>
     <li><strong>Technical request logs:</strong> Standard HTTPS server logs (such as IP address, timestamp, and HTTP status) used strictly to keep the service reliable and prevent abuse, retained only briefly.</li>
   </ul>
   <p>We do <strong>not</strong> access your contacts, photos, location, microphone, or third-party social friend lists without your explicit permission.</p>
@@ -61,32 +62,41 @@
   <h2>4. In-App Purchases</h2>
   <p>Mr. Jellyto is free to play with zero advertising. Optional cosmetic or starter in-app purchases, when offered in a release, are processed exclusively through <strong>Google Play Billing</strong> under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. We never receive or store your credit card or payment account details—only purchase confirmation receipts needed to grant and restore your items.</p>
 
-  <h2>5. Advertising and Tracking</h2>
+  <h2>5. Anonymous Game Statistics</h2>
+  <p>To find levels that are too hard and phones where the game runs badly, the game counts what happens in it and sends the totals to our own server now and then. An example of what is sent: "version 0.9.1, level 12, lost to the Chef, 2 times".</p>
+  <ul>
+    <li><strong>What is counted:</strong> levels started, won and lost and why; revives, powers, duels and Bake-Offs; shop visits and which items are bought; how many days after the first launch the game is opened (as a range); the frame rate (as a range), and the phone's memory size and Android version.</li>
+    <li><strong>What is not sent:</strong> no name, email, account ID, device ID, advertising ID, install ID or phone model, and no times of play. The server only adds the numbers to a daily total, so we cannot tell which player they came from, and there is nothing to look up or delete for one person.</li>
+    <li><strong>Your choice:</strong> turn this off at any time in <em>Settings → Game Statistics</em>. Counts that were not sent yet are then deleted from your device.</li>
+  </ul>
+  <p>We do not use any third-party analytics service for this. As with every internet request, the server sees your IP address while the message arrives; it is not stored with the statistics (see "Technical request logs" in section 2).</p>
+
+  <h2>6. Advertising and Tracking</h2>
   <p>Mr. Jellyto contains <strong>no advertisements</strong>, no third-party ad SDKs, and no advertising-ID tracking. We do not sell or rent personal information and do not share your information for cross-app behavioral advertising.</p>
 
-  <h2>6. Service Providers</h2>
+  <h2>7. Service Providers</h2>
   <p>Where online account features are enabled, we use trusted infrastructure providers solely to operate the game on our behalf:</p>
   <ul>
     <li><strong>Google Firebase Authentication</strong> (for guest, Google, and Facebook sign-in verification)</li>
-    <li><strong>Our managed game API and database server</strong> (for storing your synced Mr. Jellyto profile and game progress)</li>
+    <li><strong>Our managed game API and database server</strong> (for storing your synced Mr. Jellyto profile and game progress, and for the anonymous game statistics)</li>
     <li><strong>Google Play Services</strong> (for app distribution and optional Google Play Billing)</li>
   </ul>
   <p>All network communication between the game and our servers is encrypted in transit using HTTPS/TLS.</p>
 
-  <h2>7. Data Retention &amp; Account Deletion</h2>
+  <h2>8. Data Retention &amp; Account Deletion</h2>
   <p>We keep your account and synced progress only for as long as your account remains active. You can delete your account and associated server data at any time:</p>
   <ul>
     <li><strong>In the game:</strong> Open <em>Settings → Account → Delete Account</em> and follow the confirmation steps. This removes your local save and deletes your synced profile and progress from our server.</li>
     <li><strong>Without access to the game:</strong> See our <a href="support.html#deletion">Support &amp; Account Deletion page</a> or email us directly so we can verify ownership and erase your account data.</li>
   </ul>
 
-  <h2>8. Children's Privacy (13+)</h2>
+  <h2>9. Children's Privacy (13+)</h2>
   <p>Mr. Jellyto is intended for players aged <strong>13 and older</strong>. We do not knowingly collect personal information from children under 13 (or the applicable minimum digital consent age in your country). If you believe a child has provided personal information to us, please contact us and we will promptly delete it.</p>
 
-  <h2>9. Changes to This Policy</h2>
+  <h2>10. Changes to This Policy</h2>
   <p>We may update this Privacy Policy as new features ship (for example, when online accounts or optional in-app purchases roll out to production). We will always update the "Last updated" date at the top of this page before those changes take effect.</p>
 
-  <h2>10. Contact</h2>
+  <h2>11. Contact</h2>
   <p>If you have questions about this Privacy Policy or want to exercise your privacy rights, email us at <a href="mailto:george97lupu@gmail.com">george97lupu@gmail.com</a>.</p>
 </main>
 <footer>&copy; 2026 DoN-Code (George Lucian) · Mr. Jellyto</footer>
