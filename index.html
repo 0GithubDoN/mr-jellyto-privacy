@@ -39,23 +39,24 @@
   <p>This Privacy Policy explains how the mobile and Android TV game <strong>Mr. Jellyto</strong> (Android package <code>com.jellyto.doncode</code>), published by <strong>DoN-Code</strong> (George Lucian) ("we", "us", "our"), collects, uses, stores, and protects information when you play the game or visit our legal and support pages.</p>
 
   <div class="callout">
-    <strong>The short version:</strong> Mr. Jellyto has <strong>zero ads</strong>, never sells your data, and never tracks you across apps or websites. Offline play keeps your progress on your device. If you choose to sign in (when online accounts are enabled in a build), we only store the minimum account and game-progress data needed to save and restore your profile. The game also sends anonymous totals (such as how often a level is lost) to our own server; you can turn that off in Settings.
+    <strong>The short version:</strong> Mr. Jellyto has <strong>zero ads</strong>, never sells your data, and never tracks you across apps or websites. Offline play keeps your progress on your device. You can play as a guest or sign in with Google or Facebook. If you sign in, we store only what is needed to keep your progress safe, and your email address only in scrambled form. Other players can see the player name you choose. The game also sends anonymous totals (such as how often a level is lost) to our own server; you can turn that off in Settings.
   </div>
 
   <h2>1. Information Stored on Your Device (Offline Play)</h2>
-  <p>When you play Mr. Jellyto locally without an online account, your game progress (levels completed, stars, coins, unlocked cosmetics, Patisserie upgrades, Recipe Album progress, daily reward status, and audio/tutorial preferences) is saved locally on your device. We do not receive this local save file. Without an account, the game only sends the anonymous game statistics described in section 5, your Bake-Off run if you join the leaderboard and your race runs if you race friends (both described in section 6) and, when you buy something, the purchase check described in section 4. Uninstalling the game or clearing app storage removes local data. Depending on your Android device settings, Android Auto Backup may include app data in your personal Google account backup, which is controlled by you and Google.</p>
+  <p>When you play Mr. Jellyto as a guest or without a connection, your game progress (levels completed, stars, coins, unlocked cosmetics, Patisserie upgrades, Recipe Album progress, daily reward status, and audio/tutorial preferences) is saved locally on your device. We do not receive this local save file. As a guest, the game only sends your player name and duel recordings (section 2), the anonymous game statistics described in section 5, your Bake-Off run if you join the leaderboard and your race runs if you race friends (both described in section 6) and, when you buy something, the purchase check described in section 4. Uninstalling the game or clearing app storage removes local data. Depending on your Android device settings, Android Auto Backup may include app data in your personal Google account backup, which is controlled by you and Google.</p>
 
-  <h2>2. Optional Accounts &amp; Cloud Save (When Enabled)</h2>
-  <p>Builds that include optional sign-in let you continue as a Guest or link a Google or Facebook account (including QR/device-code sign-in on Android TV). When you sign in:</p>
+  <h2>2. Accounts, Player Names &amp; Cloud Save</h2>
+  <p>When you first open the game with an internet connection, you can sign in with Google or Facebook (where offered) or continue as a guest. Accounts are kept on our own server. You never have to sign in to play.</p>
   <ul>
-    <li><strong>Authentication identifiers:</strong> Firebase Authentication creates a unique account ID (UID) and records which sign-in provider(s) you linked (anonymous guest, Google, or Facebook).</li>
-    <li><strong>Profile preferences:</strong> Your chosen in-game avatar (preset icon 0–7) and chosen in-game display name (a preset name, or your Google first name only if you explicitly tap to use it).</li>
-    <li><strong>Synced game progress:</strong> Server-backed profile, run settlements, and reward progress so you can restore your game across reinstalls or devices.</li>
-    <li><strong>Rival recordings (shared with other players):</strong> When you finish a 1v1 duel while signed in, a short recording of that run (distance, coins, limbs and trap timing over time) is stored with your trophy count, rating and avatar colour. Other players race it as a rival and see a preset display name; they never see your account ID or your Google name. When someone races your run, we store who won so we can tell you next time you play. Recordings are deleted after 14 days (at most 20 are kept per player), and all of them are deleted with your account.</li>
-    <li><strong>Technical request logs:</strong> Standard HTTPS server logs (such as IP address, timestamp, and HTTP status) used strictly to keep the service reliable and prevent abuse, retained only briefly.</li>
+    <li><strong>Guests:</strong> our server makes a random account ID for you and keeps your player name with it. Your progress stays on your device.</li>
+    <li><strong>Signing in with Google or Facebook:</strong> their server confirms to ours who you are. We keep the ID they give us for you and which of the two you used. We use your email address only to make sure that one address belongs to one player: it is stored in scrambled (hashed) form, never as readable text, and we cannot email you with it. If they send us your first name, it is used once to suggest player names and is not stored. We never see your password, your contacts or your friends, and we do not post anything.</li>
+    <li><strong>Your player name:</strong> you choose it or take one we suggest. No two players can have the same name. <strong>Other players can see it</strong> on the leaderboard, in friend races and in duels, so please do not use your real full name. You can change it at any time. Players can report a name that is not nice; when several players do, it is replaced with a made-up one.</li>
+    <li><strong>Cloud save (only when signed in):</strong> your game progress (such as levels, stars, coins, unlocked items and settings) is stored with your account, so you can play on another device and do not lose it.</li>
+    <li><strong>Duel recordings (shared with other players):</strong> when you finish a 1v1 duel, a short recording of that run (distance, coins, limbs and trap timing over time) is stored with your trophy count, rating, avatar colour and player name. Other players race it as a rival; they never see your account ID, email or Google or Facebook name. When someone races your run, we store who won so we can tell you next time you play. Recordings are deleted after 14 days (at most 20 are kept per player), and all of them are deleted with your account.</li>
+    <li><strong>Staying signed in:</strong> your device keeps a random key. Our server stores it only in scrambled (hashed) form.</li>
+    <li><strong>Technical request logs:</strong> standard HTTPS server logs (such as IP address, timestamp, and HTTP status) used strictly to keep the service reliable and prevent abuse, retained only briefly.</li>
   </ul>
-  <p>We do <strong>not</strong> access your contacts, photos, location, microphone, or third-party social friend lists without your explicit permission.</p>
-
+  <p>We do <strong>not</strong> access your contacts, photos, location, microphone, or friend lists.</p>
   <h2>3. Notifications</h2>
   <p>If you grant notification permission on Android, Mr. Jellyto may schedule local reminders on your device (for example, when your free Recipe Chest is ready). These notifications are scheduled locally on your device without any remote push service or push token. You can disable them at any time in the game's Settings or in Android system settings.</p>
 
@@ -74,15 +75,15 @@
   <h2>6. Weekly Bake-Off Leaderboard and Friend Races (Only If You Join)</h2>
   <p>The Bake-Off has a weekly leaderboard. Looking at it sends only the week you ask for. Your run is put on it only after you tap <em>Join</em>.</p>
   <ul>
-    <li><strong>What is sent when you join:</strong> your best distance of the week and how long that run took, a made-up player name from a fixed list with a number (for example "Lime Whisk 417"), your jelly's fruit colour, and a random code that lets the game find your own row. The code is made on your device, is new every week, and is stored on the server only in scrambled (hashed) form.</li>
-    <li><strong>What others see:</strong> the made-up name, the fruit colour and the distance. Nothing else.</li>
-    <li><strong>What is not sent:</strong> no real name, email, account ID, device ID or advertising ID.</li>
+    <li><strong>What is sent when you join:</strong> your best distance of the week and how long that run took, your player name (or, if you have not chosen one, a made-up name such as "Lime Whisk 417"), your jelly's fruit colour, and a random code that lets the game find your own row. The code is made on your device, is new every week, and is stored on the server only in scrambled (hashed) form.</li>
+    <li><strong>What others see:</strong> that name, the fruit colour and the distance. Nothing else.</li>
+    <li><strong>What is not sent:</strong> no email, device ID or advertising ID. If you have an account, its key goes along so that the server can show your own name.</li>
     <li><strong>Your choice:</strong> tap <em>Leave</em> on the leaderboard to delete your run from our server at once. Otherwise each week's leaderboard is deleted within about three weeks.</li>
   </ul>
   <p><strong>Friend races.</strong> You can start a race and share its code, or enter a code a friend gave you. Nothing is sent until you do.</p>
   <ul>
-    <li><strong>What is sent:</strong> a made-up player name from the same fixed list with a number, your jelly's fruit colour and the hat, skin and back item it wears, your runs on that road (how far, how many points, and the movement of the run so friends can race against it), and a random code that lets the game find your own row. The code is made on your device, is new for every race, and is stored on the server only in scrambled (hashed) form.</li>
-    <li><strong>What others see:</strong> everyone who has the race code can see the made-up name, the look and the best run. No real name, email, account ID, device ID or advertising ID is sent.</li>
+    <li><strong>What is sent:</strong> your player name (or a made-up one), your jelly's fruit colour and the hat, skin and back item it wears, your runs on that road (how far, how many points, and the movement of the run so friends can race against it), and a random code that lets the game find your own row. The code is made on your device, is new for every race, and is stored on the server only in scrambled (hashed) form.</li>
+    <li><strong>What others see:</strong> everyone who has the race code can see that name, the look and the best run. No email, device ID or advertising ID is sent.</li>
     <li><strong>Your choice:</strong> tap <em>Leave</em> in the race to delete your run from our server at once. Every race is deleted about a week after it was started.</li>
   </ul>
 
@@ -90,10 +91,10 @@
   <p>Mr. Jellyto contains <strong>no advertisements</strong>, no third-party ad SDKs, and no advertising-ID tracking. We do not sell or rent personal information and do not share your information for cross-app behavioral advertising.</p>
 
   <h2>8. Service Providers</h2>
-  <p>Where online account features are enabled, we use trusted infrastructure providers solely to operate the game on our behalf:</p>
+  <p>We use these providers to operate the game:</p>
   <ul>
-    <li><strong>Google Firebase Authentication</strong> (for guest, Google, and Facebook sign-in verification)</li>
-    <li><strong>Our managed game API and database server</strong> (for storing your synced Mr. Jellyto profile and game progress, for the anonymous game statistics, for the weekly Bake-Off leaderboard, and for friend races)</li>
+    <li><strong>Google Sign-In and Facebook Login</strong> (only if you choose to sign in with them; they confirm to our server who you are, under their own privacy policies)</li>
+    <li><strong>Our managed game API and database server</strong> (for accounts, player names, saved progress and duel recordings, for the anonymous game statistics, for the weekly Bake-Off leaderboard, and for friend races)</li>
     <li><strong>Google Play Services</strong> (for app distribution and optional Google Play Billing)</li>
     <li><strong>Google Play Games Services</strong> (only if you have a Play Games profile: your badges in the game are shown as achievements on that profile. Google keeps them, and you can see, hide or delete them in your <a href="https://play.google.com/games/profile" rel="noopener">Play Games profile</a>. We do not receive your profile name or picture)</li>
   </ul>
@@ -102,7 +103,7 @@
   <h2>9. Data Retention &amp; Account Deletion</h2>
   <p>We keep your account and synced progress only for as long as your account remains active. You can delete your account and associated server data at any time:</p>
   <ul>
-    <li><strong>In the game:</strong> Open <em>Settings → Account → Delete Account</em> and follow the confirmation steps. This removes your local save and deletes your synced profile and progress from our server.</li>
+    <li><strong>In the game:</strong> Open <em>Settings → Account → Delete Account</em> and follow the confirmation steps. This deletes the progress on your device, and your account, player name, saved progress and duel recordings from our server.</li>
     <li><strong>Without access to the game:</strong> See our <a href="support.html#deletion">Support &amp; Account Deletion page</a> or email us directly so we can verify ownership and erase your account data.</li>
   </ul>
 
@@ -110,7 +111,7 @@
   <p>Mr. Jellyto is intended for players aged <strong>13 and older</strong>. We do not knowingly collect personal information from children under 13 (or the applicable minimum digital consent age in your country). If you believe a child has provided personal information to us, please contact us and we will promptly delete it.</p>
 
   <h2>11. Changes to This Policy</h2>
-  <p>We may update this Privacy Policy as new features ship (for example, when online accounts or optional in-app purchases roll out to production). We will always update the "Last updated" date at the top of this page before those changes take effect.</p>
+  <p>We may update this Privacy Policy as new features ship (for example, when a new online feature arrives). We will always update the "Last updated" date at the top of this page before those changes take effect.</p>
 
   <h2>12. Contact</h2>
   <p>If you have questions about this Privacy Policy or want to exercise your privacy rights, email us at <a href="mailto:george97lupu@gmail.com">george97lupu@gmail.com</a>.</p>
